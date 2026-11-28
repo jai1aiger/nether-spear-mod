@@ -1,0 +1,42 @@
+{
+  "timestamp": 1795855559303,
+  "warnings": [],
+  "thrownRender": {
+    "scaleXY": 2.15,
+    "scaleZ": 2.5,
+    "yOffset": -0.45,
+    "pitchOffset": -90,
+    "yawOffset": -90
+  },
+  "item": {
+    "chargeTicksRequired": 10,
+    "throwSpeed": 2.5,
+    "riptideStrength": 3,
+    "fireAspectSeconds": 8,
+    "meleeFlameCount": 10
+  },
+  "projectile": {
+    "loyaltyLevel": 5,
+    "lavaReturnTicks": 20,
+    "maxFlightTicks": 40,
+    "thrownDamage": 8,
+    "burnSeconds": 8,
+    "impactFlameCount": 16
+  },
+  "events": {
+    "fireResTicks": 250
+  },
+  "heldPose": {
+    "rotZ": -24,
+    "transY": 1.5,
+    "transZ": 4,
+    "scaleXY": 2.05,
+    "scaleZ": 2.4
+  },
+  "throwingPose": {
+    "rotZ": 170,
+    "transY": -1,
+    "scaleXY": 2.05,
+    "scaleZ": 2.4
+  }
+}

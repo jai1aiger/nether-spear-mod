@@ -1,0 +1,25 @@
+{
+  "parent": "netherspear:item/nether_spear",
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [0, -90, 170],
+      "translation": [0, -1.0, 0.0],
+      "scale": [2.05, 2.05, 2.4]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [0, 90, -170],
+      "translation": [0, -1.0, 0.0],
+      "scale": [2.05, 2.05, 2.4]
+    },
+    "firstperson_righthand": {
+      "rotation": [12, -90, 0],
+      "translation": [5.2, -2.5, -5.0],
+      "scale": [1.1, 1.1, 1.25]
+    },
+    "firstperson_lefthand": {
+      "rotation": [12, 90, 0],
+      "translation": [5.2, -2.5, -5.0],
+      "scale": [1.1, 1.1, 1.25]
+    }
+  }
+}
