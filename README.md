@@ -8,7 +8,8 @@
 A **Nether-only fiery Trident-style 3D Lance** mod featuring a 168-element Blockbench **Nether Spear** (`netherspear:nether_spear`) and **Crimson Spear** catalyst (`netherspear:spear`), Nether-gated crafting ritual, held **Fire Resistance**, **Lava Riptide** spin-dashing, **Quick Loyalty V** projectile return, and fiery impact ignition without lightning.
 
 > **Interactive Live 3D Studio (Safe Browser Sandbox):**
-> This repository includes a Three.js **Live Code & 3D Parameters Studio** (`live-preview/`, configured for Vercel via `vercel.json`). Any edits made in the public web studio run inside your browser sandbox (`SANDBOX LIVE`) and **never modify the original mod or compiled `.jar`**.
+> - **Live Web App:** https://jai1aiger.github.io/nether-spear-mod/
+> - This repository includes a Three.js **Live Code & 3D Parameters Studio** (`live-preview/`, deployed to GitHub Pages and Vercel-ready via `vercel.json`). Any edits made in the public web studio run inside your browser sandbox (`SANDBOX LIVE`) and **never modify the original mod or compiled `.jar`**.
 
 ---
 
@@ -70,8 +71,9 @@ Arrange **1 Netherite Spear** (or **Crimson Spear**) in the center surrounded by
 
 ## Live 3D Studio & Parameter Preview (`live-preview/`)
 
-### Hosted Live View (Vercel — Browser Sandbox)
-Deploy directly to Vercel using the included [`vercel.json`](./vercel.json):
+### Hosted Live View (Direct Link + Vercel)
+- **Live Deployed Studio (GitHub Pages):** https://jai1aiger.github.io/nether-spear-mod/
+- **Vercel One-Click Deploy:** Deploy directly to Vercel using [`vercel.json`](./vercel.json):
 
 [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/jai1aiger/nether-spear-mod)
 
