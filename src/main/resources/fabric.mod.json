@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "netherspear",
+  "version": "1.0.0",
+  "name": "Nether Spear Mod",
+  "description": "A Nether-only spear crafted from blaze rods, fire charges, and a Netherite Spear, works like a trident only in the Nether.",
+  "authors": ["Kilo"],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/netherspear/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "net.kilocode.netherspear.NeatherSpearMod"
+    ],
+    "client": [
+      "net.kilocode.netherspear.client.NeatherSpearClientMod"
+    ]
+  },
+  "mixins": [
+    "netherspear.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

@@ -1,0 +1,18 @@
+# Build & Package Artifacts
+build/
+mods/*.jar
+*.class
+*.log
+__pycache__/
+cp_*.txt
+
+# IDE & OS
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Live Preview Dependencies & Generated Static Dist
+live-preview/node_modules/
+live-preview/dist/

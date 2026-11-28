@@ -1,0 +1,14 @@
+{
+  "model": {
+    "type": "minecraft:condition",
+    "on_false": {
+      "type": "minecraft:model",
+      "model": "netherspear:item/nether_spear"
+    },
+    "on_true": {
+      "type": "minecraft:model",
+      "model": "netherspear:item/nether_spear_throwing"
+    },
+    "property": "minecraft:using_item"
+  }
+}

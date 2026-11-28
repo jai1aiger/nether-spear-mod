@@ -1,0 +1,7 @@
+{
+  "item.netherspear.spear": "Crimson Spear",
+  "item.netherspear.nether_spear": "Nether Spear",
+  "itemGroup.combat": "Combat",
+  "recipe.netherspear.nether_spear": "Nether Spear",
+  "netherspear.tooltip.only_in_nether": "The Nether Spear only awakens in the Nether."
+}
